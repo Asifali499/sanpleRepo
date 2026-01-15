@@ -1,0 +1,5 @@
+it should not show red in git status
+it must not show red in git status
+
+it  is temporary change bcz i want to use -- stage
+merging the file
